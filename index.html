@@ -1,0 +1,379 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAFEZONE | Rectorado</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="sidebar">
+
+    <div class="logo">
+        <img src="logo.jpeg" alt="Escudo institucional">
+
+        <div class="logo-texto">
+            <h2>SAFE<span>ZONE</span></h2>
+            <p>Unidad Educativa Fiscal</p>
+            <small>"Réplica Vicente Rocafuerte"</small>
+        </div>
+    </div>
+
+    <div class="menu">
+        <a href="#inicio" class="activo">▦ Panel principal</a>
+        <a href="#registrar">＋ Registrar reporte</a>
+        <a href="#reportes">▤ Gestionar reportes</a>
+        <a href="#areas">⌂ Áreas institucionales</a>
+        <a href="#estadisticas">▥ Estadísticas</a>
+    </div>
+
+    <div class="sidebar-footer">
+        <p>SAFEZONE</p>
+        <small>Sistema de infraestructura</small>
+    </div>
+</div>
+
+<main class="contenido">
+
+    <header>
+        <div>
+            <h2>Panel administrativo</h2>
+            <p>Bienvenido al sistema de gestión de infraestructura.</p>
+        </div>
+
+        <div class="usuario">
+            <div class="avatar">R</div>
+            <div>
+                <strong>Rectorado</strong>
+                <small>Personal autorizado</small>
+            </div>
+        </div>
+    </header>
+
+    <!-- PANEL PRINCIPAL -->
+    <section id="inicio">
+
+        <div class="bienvenida">
+            <div>
+                <span class="etiqueta">SISTEMA INSTITUCIONAL</span>
+                <h1>Bienvenido a SAFEZONE</h1>
+                <p>
+                    Administra los reportes de daños, necesidades y
+                    mantenimiento de la infraestructura educativa.
+                </p>
+                <a href="#registrar" class="boton">Registrar nuevo reporte</a>
+            </div>
+
+            <div class="icono">🏫</div>
+        </div>
+
+        <h2 class="titulo">Resumen de reportes</h2>
+
+        <div class="estadisticas">
+
+            <div class="tarjeta">
+                <span>Reportes recibidos</span>
+                <h2 id="total">0</h2>
+                <p>Total registrado</p>
+            </div>
+
+            <div class="tarjeta pendiente">
+                <span>Pendientes</span>
+                <h2 id="pendientes">0</h2>
+                <p>Necesitan atención</p>
+            </div>
+
+            <div class="tarjeta revision">
+                <span>En revisión</span>
+                <h2 id="revision">0</h2>
+                <p>En proceso de evaluación</p>
+            </div>
+
+            <div class="tarjeta solucionado">
+                <span>Solucionados</span>
+                <h2 id="solucionados">0</h2>
+                <p>Trabajos completados</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- REGISTRAR REPORTE -->
+    <section id="registrar" class="seccion">
+
+        <div class="encabezado">
+            <h2>Registrar nuevo reporte</h2>
+            <p>Ingresa los datos del problema de infraestructura.</p>
+        </div>
+
+        <div class="formulario">
+
+            <form id="formReporte">
+
+                <div class="grupo">
+                    <label for="responsable">Nombre del responsable del reporte</label>
+                    <input type="text" id="responsable"
+                    placeholder="Nombre de quien registra" required>
+                </div>
+
+                <!-- CURSOS Y PARALELOS -->
+                <div class="grupo">
+                    <label for="curso">Curso y paralelo</label>
+
+                    <select id="curso" name="curso" required>
+                        <option value="">Seleccione un curso</option>
+
+                        <optgroup label="Educación General Básica">
+                            <option value="8vo EGB - A">8vo EGB - A</option>
+                            <option value="8vo EGB - B">8vo EGB - B</option>
+                            <option value="8vo EGB - C">8vo EGB - C</option>
+
+                            <option value="9no EGB - A">9no EGB - A</option>
+                            <option value="9no EGB - B">9no EGB - B</option>
+                            <option value="9no EGB - C">9no EGB - C</option>
+
+                            <option value="10mo EGB - A">10mo EGB - A</option>
+                            <option value="10mo EGB - B">10mo EGB - B</option>
+                            <option value="10mo EGB - C">10mo EGB - C</option>
+                        </optgroup>
+
+                        <optgroup label="Bachillerato General">
+                            <option value="1ro BGU - A">1ro BGU - A</option>
+                            <option value="1ro BGU - B">1ro BGU - B</option>
+                            <option value="1ro BGU - C">1ro BGU - C</option>
+
+                            <option value="2do BGU - A">2do BGU - A</option>
+                            <option value="2do BGU - B">2do BGU - B</option>
+                            <option value="2do BGU - C">2do BGU - C</option>
+
+                            <option value="3ro BGU - A">3ro BGU - A</option>
+                            <option value="3ro BGU - B">3ro BGU - B</option>
+                            <option value="3ro BGU - C">3ro BGU - C</option>
+                        </optgroup>
+
+                        <optgroup label="Bachillerato Técnico">
+                            <option value="1ro BT - A">1ro BT - A</option>
+                            <option value="1ro BT - B">1ro BT - B</option>
+                            <option value="1ro BT - C">1ro BT - C</option>
+
+                            <option value="2do BT - A">2do BT - A</option>
+                            <option value="2do BT - B">2do BT - B</option>
+                            <option value="2do BT - C">2do BT - C</option>
+
+                            <option value="3ro BT - A">3ro BT - A</option>
+                            <option value="3ro BT - B">3ro BT - B</option>
+                            <option value="3ro BT - C">3ro BT - C</option>
+                        </optgroup>
+
+                    </select>
+                </div>
+
+                <!-- ÁREA Y TIPO DE PROBLEMA -->
+                <div class="fila">
+
+                    <div class="grupo">
+                        <label for="area">Área afectada</label>
+
+                        <select id="area" required>
+                            <option value="">Seleccionar área</option>
+                            <option>Aulas</option>
+                            <option>Baños</option>
+                            <option>Pasillos y escaleras</option>
+                            <option>Patio y espacios comunes</option>
+                            <option>Laboratorio de Biología</option>
+                            <option>Laboratorios de Bachillerato Técnico</option>
+                            <option>Biblioteca</option>
+                            <option>Oficinas administrativas</option>
+                            <option>Instalaciones eléctricas</option>
+                            <option>Instalaciones de agua</option>
+                            <option>Otra área</option>
+                        </select>
+                    </div>
+
+                    <div class="grupo">
+                        <label for="tipo">Tipo de problema</label>
+
+                        <select id="tipo" required>
+                            <option value="">Seleccionar problema</option>
+                            <option>Daño estructural</option>
+                            <option>Mobiliario deteriorado</option>
+                            <option>Falla eléctrica</option>
+                            <option>Fuga de agua</option>
+                            <option>Daño de equipos</option>
+                            <option>Problema de limpieza</option>
+                            <option>Falta de mantenimiento</option>
+                            <option>Otro</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <!-- UBICACIÓN Y FECHA -->
+                <div class="fila">
+
+                    <div class="grupo">
+                        <label for="ubicacion">Ubicación específica</label>
+                        <input type="text" id="ubicacion"
+                        placeholder="Ej. Segundo piso, aula 5" required>
+                    </div>
+
+                    <div class="grupo">
+                        <label for="fecha">Fecha del reporte</label>
+                        <input type="date" id="fecha" required>
+                    </div>
+
+                </div>
+
+                <!-- PRIORIDAD Y ENCARGADO -->
+                <div class="fila">
+
+                    <div class="grupo">
+                        <label for="prioridad">Nivel de prioridad</label>
+
+                        <select id="prioridad" required>
+                            <option value="">Seleccionar prioridad</option>
+                            <option>Alta</option>
+                            <option>Media</option>
+                            <option>Baja</option>
+                        </select>
+                    </div>
+
+                <!-- DESCRIPCIÓN -->
+                <div class="grupo">
+                    <label for="descripcion">Descripción del problema</label>
+
+                    <textarea id="descripcion"
+                    placeholder="Describe detalladamente el daño encontrado..."
+                    required></textarea>
+                </div>
+
+                <!-- FOTOGRAFÍA -->
+                <div class="grupo">
+                    <label for="fotografia">Fotografía del problema</label>
+                    <input type="file" id="fotografia" accept="image/*">
+                </div>
+
+                <button type="submit" class="boton">
+                    Guardar reporte
+                </button>
+
+                <p id="mensaje"></p>
+
+            </form>
+        </div>
+    </section>
+
+    <!-- GESTIONAR REPORTES -->
+    <section id="reportes" class="seccion">
+
+        <div class="encabezado">
+            <h2>Gestión de reportes</h2>
+            <p>Consulta y actualiza el estado de los problemas registrados.</p>
+        </div>
+
+        <div class="tabla-contenedor">
+
+            <table>
+                <thead>
+    <tr>
+        <th>Código</th>
+        <th>Responsable</th>
+        <th>Curso</th>
+        <th>Área</th>
+        <th>Problema</th>
+        <th>Prioridad</th>
+        <th>Estado</th>
+        <th>Actualizar</th>
+    </tr>
+</thead>
+
+                <tbody id="tablaReportes">
+                </tbody>
+            </table>
+
+        </div>
+    </section>
+
+    <!-- ÁREAS INSTITUCIONALES -->
+    <section id="areas" class="seccion">
+
+        <div class="encabezado">
+            <h2>Áreas institucionales</h2>
+            <p>Espacios que forman parte del sistema de mantenimiento.</p>
+        </div>
+
+        <div class="areas-grid">
+
+            <div class="area-card">🏫 <h3>Aulas</h3></div>
+            <div class="area-card">🧬 <h3>Laboratorio de Biología</h3></div>
+            <div class="area-card">🔧 <h3>Laboratorios de Bachillerato Técnico</h3></div>
+            <div class="area-card">🚻 <h3>Baños</h3></div>
+            <div class="area-card">💡 <h3>Electricidad</h3></div>
+            <div class="area-card">🚰 <h3>Agua potable</h3></div>
+            <div class="area-card">📚 <h3>Biblioteca</h3></div>
+            <div class="area-card">🏢 <h3>Administración</h3></div>
+            <div class="area-card">🚶 <h3>Pasillos y escaleras</h3></div>
+            <div class="area-card">🌳 <h3>Patio y espacios comunes</h3></div>
+
+        </div>
+    </section>
+
+    <!-- ESTADÍSTICAS -->
+    <section id="estadisticas" class="seccion">
+
+        <div class="encabezado">
+            <h2>Estadísticas institucionales</h2>
+            <p>Resumen de los reportes según su estado.</p>
+        </div>
+
+        <div class="grafico">
+
+            <div class="barra-item">
+                <span>Pendientes</span>
+
+                <div class="barra-fondo">
+                    <div id="barraPendiente" class="barra naranja"></div>
+                </div>
+
+                <strong id="porcentajePendiente">0%</strong>
+            </div>
+
+            <div class="barra-item">
+                <span>En revisión</span>
+
+                <div class="barra-fondo">
+                    <div id="barraRevision" class="barra morada"></div>
+                </div>
+
+                <strong id="porcentajeRevision">0%</strong>
+            </div>
+
+            <div class="barra-item">
+                <span>Solucionados</span>
+
+                <div class="barra-fondo">
+                    <div id="barraSolucionado" class="barra verde"></div>
+                </div>
+
+                <strong id="porcentajeSolucionado">0%</strong>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <h3>SAFEZONE</h3>
+        <p>Sistema de gestión de infraestructura institucional.</p>
+        <small>Proyecto tecnológico estudiantil - 2026</small>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
